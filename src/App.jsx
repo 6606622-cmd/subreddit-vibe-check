@@ -14,8 +14,8 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/reddit/${encodeURIComponent(name)}`
-      );
+  `https://subreddit-vibe-check-api.onrender.com/api/reddit/${encodeURIComponent(name)}`
+);
 
       if (!response.ok) {
         throw new Error("Failed to fetch posts");
