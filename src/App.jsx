@@ -14,7 +14,7 @@ function App() {
 
     try {
       const response = await fetch(
-  `https://subreddit-vibe-check-api.onrender.com/api/reddit/${encodeURIComponent(name)}`
+  `https://subreddit-vibe-check-2.onrender.com/api/reddit/${encodeURIComponent(name)}`
 );
 
       if (!response.ok) {
